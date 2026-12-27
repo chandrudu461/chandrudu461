@@ -2,7 +2,7 @@
 
 Full Stack Software Engineer based in Hyderabad, India.
 
-I have spent three years building production systems at Edwisely, on a platform serving 70,000 to 80,000 users. My work covers Python back-ends, React front-ends, and LLM applications.
+I have spent three years building production systems on a platform serving 70,000 to 80,000 users. My work covers Python back-ends, React front-ends, and LLM applications.
 
 ## Selected work
 
